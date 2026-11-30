@@ -31,7 +31,7 @@ The model uses the Cleavage Energy Benchmarking Dataset for surface Stability Mo
 - R² = 0.844
 - MAE = 0.0098 eV/Å²
 - RMSE = 0.0181 eV/Å²
-<img width="1620" height="870" alt="image" src="https://github.com/user-attachments/assets/9b4b90f6-4b37-4eb2-aa5a-fec1c04b6f3e" />
+<img width="324" height="174" alt="image" src="https://github.com/user-attachments/assets/9b4b90f6-4b37-4eb2-aa5a-fec1c04b6f3e" />
 
 ## Main Conclusion
 The model successfully identified GaAs (110) as the lowest-energy cleavage plane, closely matching the literature value. Although the predicted energies for (100) and (111) differed from literature values, the model demonstrated promise in identifying favorable cleavage planes for controlled spalling. 
