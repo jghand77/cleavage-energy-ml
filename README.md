@@ -12,7 +12,7 @@ Cleavage-energy dataset: https://doi.org/10.5281/zenodo.16970768
 
 The model uses the Cleavage Energy Benchmarking Dataset for surface Stability Modeling, containing, bulk crystal structures, Miller indices, and DFT-calculated cleavage energies The raw dataset contains approximately 36,718 surface structures. 
 ## Workflow
-1. Load and inspect the cleavage-energy dataset
+1. Load and inspect the cleavage-energy dataset.
 2. Extract chemical compositions from the stored bulk structures.
 3. Generate Magpie composition features using Matminer.
 4. Separate Miller indices into h, k, and l inputs.
@@ -21,16 +21,16 @@ The model uses the Cleavage Energy Benchmarking Dataset for surface Stability Mo
 7. Predict cleavage energies for GaAs (100), (110), and (111).
 
 ## Model Inputs
-- Magpie composition features
-- Miller indices h, k, and l
+- Magpie composition features.
+- Miller indices h, k, and l.
 
 ## Model Output
 - Predicted cleavage energy in eV/Å².
 
 ## Results
-- R² = 0.844
-- MAE = 0.0098 eV/Å²
-- RMSE = 0.0181 eV/Å²
+- R² = 0.844.
+- MAE = 0.0098 eV/Å².
+- RMSE = 0.0181 eV/Å².
 <img width="324" height="174" alt="image" src="https://github.com/user-attachments/assets/9b4b90f6-4b37-4eb2-aa5a-fec1c04b6f3e" />
 
 ## Main Conclusion
